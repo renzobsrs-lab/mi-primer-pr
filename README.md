@@ -1,6 +1,6 @@
 ﻿# mi-primer-pr
 
-Repo de practica para aprendeer el flujo de Pull Requests con GitHub.
+Repo de practica para aprender el flujo de Pull Requests con GitHub.
 
 ## ¿Que es un Pull Request?
 
